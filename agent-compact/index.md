@@ -28,6 +28,10 @@
 - **原始材料本来就很长，第一轮要读多少？** [长输入与选择性读取](selective-reading.md)说明 Agent 如何按需读取文件，必要时再压缩对话。
 - **缩短上下文会影响准确率吗？成本又是怎么算的？** [长程任务的实验结果与成本](evidence.md)对照不同模型的实验结果，区分峰值上下文、总用量和估算成本。
 
+## 工程实践
+
+连续交互中，改写历史还会影响缓存和等待时间。可对读 camelAI 的[工具结果清理算例](../engineering-practice/context-layers.md)与[空闲压缩案例](../engineering-practice/compaction-timing.md)。两篇博客按各自的工作负载估算费用，未沿用本专题的论文基准。
+
 ## 中英对读
 
 对照 [英文原文 PDF](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf) 与 [中文译文 3.0](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md)。长输入的文件读取方式见 §2.4.2（第 7 页，译文第 172–174 行），实验结论与适用范围见 §6（第 15 页，译文第 287–293 行）。有歧义时以英文原文为准。

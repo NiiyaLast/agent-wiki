@@ -17,6 +17,12 @@ NVIDIA《You don’t need long context》
 
 ## Agent 权限控制
 
+Zhou 和 Zhang《Rethinking Access Control for AI Agents: Recent Advances and Open Challenges》
+
+Wei 和 Xiong《Access Control for Agentic AI: From Permissions to Effects》
+
+Malik 等《Decentralized Granular Access Control for Agentic AI Systems in Critical Infrastructure》
+
 [权限控制 Wiki 目录](agent-access-control/index.md) · [综合导读：一份费用摘要怎样才能发出去？](agent-access-control/topics/agent-access-control.md)
 
 - **核心概念** — [任务授权与效果](agent-access-control/topics/concepts.md) · [最小特权规划与上下文决策权](agent-access-control/topics/planning-context.md)
@@ -41,3 +47,13 @@ Anthropic《智能体记忆的组成部分》
 - [双语来源](agent-memory/来源.md) · [维护日志](agent-memory/log.md) — 按图号核对原文和译文，查看专题更新记录。
 
 可在本专题直接查阅[中文译文与配图](agent-memory/sources/智能体记忆的组成部分.md)。
+
+## Agent 工程实践
+
+[按问题查找](engineering-practice/index.md) · [维护日志](engineering-practice/log.md)
+
+首批收录 camelAI 关于上下文管理和重启恢复的三篇工程博客。
+
+- [清掉旧工具结果，为什么输入费反而涨了？](engineering-practice/context-layers.md) — 比较入口过滤、提示缓存、旧结果清理与长期记忆，复算一次缓存重写的费用。
+- [何时压缩上下文，才能少打断用户？](engineering-practice/compaction-timing.md) — 结合用户停顿和缓存时效安排压缩，在连续工具调用中保留完整的调用与结果。
+- [LangChain 与 LangGraph 重启后，Agent 能从哪里继续？](engineering-practice/restart-recovery.md) — 分清线程检查点、跨线程记忆、工作区文件和外部操作的恢复条件。

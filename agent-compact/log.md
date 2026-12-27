@@ -14,3 +14,7 @@
 ### 2026-12-26 · 附录 A 与 G 对读
 
 新增[交接信息如何组织](handoff.md)和[压缩提示词中英对照](compaction-prompts.md)，对照两套框架的交接条目、模板变量及四份中英文模板。[首页](index.md)补充阅读入口，[质量页](quality.md)区分交接选材与压缩频率的影响，[机制页](mechanism.md)说明压缩提示和摘要分别出现在哪段对话中。
+
+## 2026-12-27
+
+[首页](index.md#工程实践)补充[工具结果清理](../engineering-practice/context-layers.md)和[压缩时机](../engineering-practice/compaction-timing.md)两个工程案例入口，区分博客费用估算与论文实验。
