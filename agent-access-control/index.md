@@ -17,10 +17,10 @@
 
 ## 回查三篇论文
 
-| 论文提供的证据 | 中文译文 | 原文 PDF |
-| --- | --- | --- |
-| 研究综述 · 机制分类与工作流难题 | [重新思考 AI 智能体的访问控制：近期进展与待解难题](translations/2611.06764v2/index.md) | [2611.06764v2](../../agent-access-control/2611.06764v2.pdf) |
-| 形式模型 · AGAC 的定理前提与参考架构 | [面向智能体 AI 的访问控制：从权限到效果](translations/2611.40914v3/index.md) | [2611.40914v3](../../agent-access-control/2611.40914v3.pdf) |
-| 部署报告 · 云基础设施运维的八个月观测 | [关键基础设施中 AI 智能体系统的去中心化细粒度访问控制](translations/2607.22611v1/index.md) | [2607.22611v1](../../agent-access-control/2607.22611v1.pdf) |
+| 论文提供的证据 | 中文译文 | 原文 PDF | 译文校对 |
+| --- | --- | --- | --- |
+| 研究综述 · 机制分类与工作流难题 | [重新思考 AI 智能体的访问控制：近期进展与待解难题](translations/2611.06764v2/index.md) | [2611.06764v2](sources/2611.06764v2.pdf) | [修订记录](translations/2611.06764v2/revision-2.md) |
+| 形式模型 · AGAC 的定理前提与参考架构 | [面向智能体 AI 的访问控制：从权限到效果](translations/2611.40914v3/index.md) | [2611.40914v3](sources/2611.40914v3.pdf) | [修订记录](translations/2611.40914v3/revision-2.md) |
+| 部署报告 · 云基础设施运维的八个月观测 | [关键基础设施中 AI 智能体系统的去中心化细粒度访问控制](translations/2607.22611v1/index.md) | [2607.22611v1](sources/2607.22611v1.pdf) | [修订记录](translations/2607.22611v1/revision-2.md) |
 
-[维护日志](log.md) · [项目约定](../../agent-access-control/AGENTS.md)
+[维护日志](log.md) · [项目约定](project-notes.md)

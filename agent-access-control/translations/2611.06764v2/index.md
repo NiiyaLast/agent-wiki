@@ -1,6 +1,6 @@
 # 重新思考 AI 智能体的访问控制：近期进展与待解难题
 
-[原文 PDF](../../../../agent-access-control/2611.06764v2.pdf) · [Wiki 索引](../../index.md) · [arXiv:2611.06764v2](https://arxiv.org/abs/2611.06764v2) [cs.SE] · 2026 年 11 月 14 日 · 中文译本 3.0
+[原文 PDF](../../sources/2611.06764v2.pdf) · [Wiki 索引](../../index.md) · [arXiv:2611.06764v2](https://arxiv.org/abs/2611.06764v2) [cs.SE] · 2026 年 11 月 14 日 · 中文译本 3.0
 
 原题 *Rethinking Access Control for AI Agents: Recent Advances and Open Challenges*  
 Chijin Zhou，中国华东师范大学  

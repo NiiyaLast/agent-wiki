@@ -23,4 +23,4 @@
 
 ## 阅读说明
 
-可直接在 GitHub 阅读专题正文。上下文压缩专题的论文 PDF、译稿和配图已收录在本仓库。权限控制专题的原文 PDF 和项目记录仍依赖与本仓库并列的 `agent-access-control/` 目录。仅克隆本仓库时，后者的跨仓库链接不可用。
+可直接在 GitHub 阅读专题正文。上下文压缩专题的论文 PDF、译稿和配图已收录在本仓库。权限控制专题的[三篇论文原文、中文译文和修订记录](agent-access-control/index.md#回查三篇论文)也可在本仓库查阅。论文版本与校对流程见[项目约定](agent-access-control/project-notes.md)。

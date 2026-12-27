@@ -32,7 +32,7 @@ Malik 等《Decentralized Granular Access Control for Agentic AI Systems in Crit
 - **中文译文** — [访问控制综述](agent-access-control/translations/2611.06764v2/index.md) · [从权限到效果](agent-access-control/translations/2611.40914v3/index.md) · [关键基础设施运维实践](agent-access-control/translations/2607.22611v1/index.md)
 - [权限控制维护日志](agent-access-control/log.md) — 按日期查看本专题的更新。
 
-原文 PDF 与项目记录链接依赖与 `agent-wiki` 并列的 `agent-access-control` 目录。
+[三篇论文的原文 PDF、译文与修订记录](agent-access-control/index.md#回查三篇论文) · [项目约定](agent-access-control/project-notes.md)
 
 ## Agent 记忆
 

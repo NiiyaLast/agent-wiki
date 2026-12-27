@@ -1,6 +1,6 @@
 # 关键基础设施中 AI 智能体系统的去中心化细粒度访问控制
 
-[原文 PDF](../../../../agent-access-control/2607.22611v1.pdf) · [Wiki 索引](../../index.md)
+[原文 PDF](../../sources/2607.22611v1.pdf) · [Wiki 索引](../../index.md)
 
 原题 *Decentralized Granular Access Control for Agentic AI Systems in Critical Infrastructure*  
 版本 [arXiv:2607.22611v1](https://arxiv.org/abs/2607.22611v1) [cs.AI]，2026 年 6 月 14 日

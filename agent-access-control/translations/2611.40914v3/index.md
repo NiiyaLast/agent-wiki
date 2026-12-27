@@ -1,6 +1,6 @@
 # 面向智能体 AI 的访问控制：从权限到效果
 
-[原文 PDF](../../../../agent-access-control/2611.40914v3.pdf) · [Wiki 索引](../../index.md) · [arXiv:2611.40914v3](https://arxiv.org/abs/2611.40914v3) [cs.AI] · 2026 年 12 月 15 日 · 译文 3.0
+[原文 PDF](../../sources/2611.40914v3.pdf) · [Wiki 索引](../../index.md) · [arXiv:2611.40914v3](https://arxiv.org/abs/2611.40914v3) [cs.AI] · 2026 年 12 月 15 日 · 译文 3.0
 
 *Access Control for Agentic AI: From Permissions to Effects*
 
