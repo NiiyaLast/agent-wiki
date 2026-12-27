@@ -19,7 +19,7 @@ Anthropic 研究文章 [The components of agent memory 原文](https://www.anthr
 | *Dreaming can correct memory*，图 6–8，[月见山案例](agent-memory/做梦.md#月见山的下一步该往哪走) | Claude 对照会话实录纠正地标笔记，后续路线改变。三种条件各展示一局。 | 有依据的更正应单列。案例不能估计普遍纠错率，也不能据此给 pi 开放往期原料。 |
 | *Dreaming can build new memory representations*，图 10，[Stainless 对照](agent-memory/维基与搜索.md#维基逐轮扩充后搜索还有用吗) | 建库从 2 次会话增至 128 次时，同组 25 题仅查 Wiki 的评分项达成率从 13% 升到 48%。建库期间能回查来源。 | 总体答题表现可以提高，同时某条旧主张仍可能丢失。该实验没有逐期跟踪同一主张，无法给出漂移率。 |
 
-**作者提议与邻近研究。** Anthropic 在 [Thinking backward, looking forward](agent-memory/sources/智能体记忆的组成部分.md#回望过去展望未来) 中讨论一开始就记错、环境变化后过时两类风险，提出优先复查易变内容或按访问频率安排复查，未给最佳周期。NVIDIA《You don’t need long context》用[§3.1 抛硬币思想实验](agent-compact/quality.md#哪些历史不能靠摘要恢复)说明固定预算摘要无法保证恢复任意旧细节，[附录 G 的交接提示](agent-compact/handoff.md#两份压缩提示词如何安排这些内容)要求区分观测与假设、记下确切数值和位置。见 [§3.1 原文 p.10](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=10) 和 [附录 G 原文 pp.30–31](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30)（沿用知识库的本地 PDF 链接）。后者研究单个任务的上下文压缩，不能用来估计跨期 Wiki 的失真速度。
+**作者提议与邻近研究。** Anthropic 在 [Thinking backward, looking forward](agent-memory/sources/智能体记忆的组成部分.md#回望过去展望未来) 中讨论一开始就记错、环境变化后过时两类风险，提出优先复查易变内容或按访问频率安排复查，未给最佳周期。NVIDIA《You don’t need long context》用[§3.1 抛硬币思想实验](agent-compact/quality.md#哪些历史不能靠摘要恢复)说明固定预算摘要无法保证恢复任意旧细节，[附录 G 的交接提示](agent-compact/handoff.md#两份压缩提示词如何安排这些内容)要求区分观测与假设、记下确切数值和位置。见 [§3.1 原文 p.10](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=10) 和 [附录 G 原文 pp.30–31](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=30)（沿用知识库的本地 PDF 链接）。后者研究单个任务的上下文压缩，不能用来估计跨期 Wiki 的失真速度。
 
 **以下均为本地工程建议。** 知识库没有直接验证 pi 图文任务的逐期盲评、评分规则或验收阈值。
 

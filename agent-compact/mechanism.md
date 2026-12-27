@@ -18,11 +18,11 @@ Agent 刚收到一条命令的结果，下一步还能看到哪些历史？**FHA
 | 对话结束时压缩（End-of-Conversation Compaction，EoCC） | 当前对话超过预设长度阈值 | 交接前逐条累积的历史。交接后从原任务和压缩状态继续 |
 | 单动作压缩（Single-Action Compaction，SAC） | 每执行一个环境动作并观察结果后 | 新对话拿到原任务和更新后的语义状态，几乎不带旧对话记录 |
 
-![三种方式如何累积历史、触发压缩和开启新对话](../../agent-compact/you-dont-need-long-context/figures/fig3.png)
+![三种方式如何累积历史、触发压缩和开启新对话](sources/2611.05306v1/figures/fig3.png)
 
-[论文 §2.4.1 图 3，PDF 第 7 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=7)。从左到右依次为完整历史累积（FHA）、对话结束时压缩（EoCC）和单动作压缩（SAC）。
+[论文 §2.4.1 图 3，PDF 第 7 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=7)。从左到右依次为完整历史累积（FHA）、对话结束时压缩（EoCC）和单动作压缩（SAC）。
 
-术语和框架见 [§2.1，PDF 第 3–4 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=3) 和 [§2.4，PDF 第 6 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=6)。
+术语和框架见 [§2.1，PDF 第 3–4 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=3) 和 [§2.4，PDF 第 6 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=6)。
 
 ## EoCC 在什么时候结束一段对话
 
@@ -32,7 +32,7 @@ Agent 刚收到一条命令的结果，下一步还能看到哪些历史？**FHA
 2. 较高的 24K 上限为压缩回合留出空间。若到达上限仍未完成压缩，当前对话就会终止。两个数的差额并不代表摘要的固定长度。
 3. 压缩成功后，框架沿用系统提示词，在新对话中提供原任务和压缩结果。再次超过阈值时，模型根据上次交接和新增记录重新写出状态。框架只传递最新一份摘要，无须逐份追加历次摘要。
 
-出处见 [§2.4.1 图 3 中栏，PDF 第 7 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=7)、[§5 表 2，PDF 第 14 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=14) 和 [附录 G.1–G.2，PDF 第 30–31 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30)。
+出处见 [§2.4.1 图 3 中栏，PDF 第 7 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=7)、[§5 表 2，PDF 第 14 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=14) 和 [附录 G.1–G.2，PDF 第 30–31 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30)。
 
 ## SAC 如何在动作之间更新状态
 
@@ -44,7 +44,7 @@ Agent 刚收到一条命令的结果，下一步还能看到哪些历史？**FHA
 
 因此，“单动作”限制的是每段对话中的环境动作次数。写出状态仍需要一个模型回合。第 5 节在 `mini-swe-agent` 上测试这一管理方式，底层框架、模型和任务环境保持不变。
 
-出处见 [§2.4.1 图 3 右栏，PDF 第 7 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=7) 和 [§5，PDF 第 14 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=14)。
+出处见 [§2.4.1 图 3 右栏，PDF 第 7 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=7) 和 [§5，PDF 第 14 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=14)。
 
 ## 原任务、交接摘要和环境各保留什么
 
@@ -59,7 +59,7 @@ Agent 刚收到一条命令的结果，下一步还能看到哪些历史？**FHA
 
 附录 A 强调尽量逐字保留原任务。上表中，框架已把任务单独交给模型，摘要可以集中写后续需要的状态。两套提示词怎样把这些内容分成六项和四项，见[交接信息如何组织](handoff.md)。若接手者还需要查回某一次观察，见[压缩质量与历史依赖](quality.md)。
 
-出处见 [附录 A，PDF 第 20 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=20)、[附录 G.1–G.2 模板，PDF 第 30–31 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30) 和 [附录 G.2 变量表，PDF 第 31 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=31)。
+出处见 [附录 A，PDF 第 20 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=20)、[附录 G.1–G.2 模板，PDF 第 30–31 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30) 和 [附录 G.2 变量表，PDF 第 31 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=31)。
 
 ## 从 SAC 实验到 SSSM 设想
 
@@ -67,4 +67,4 @@ Agent 刚收到一条命令的结果，下一步还能看到哪些历史？**FHA
 
 作者把这种跨回合、可解释的自然语言状态与状态空间模型（SSM）在相邻 token 生成之间传递的黑箱神经网络状态作比较。SSSM 能否提高训练数据效率、达到完整历史模型的表现，仍属作者推测。表 2 报告的是 SAC 等运行方式的[实验证据](evidence.md)。
 
-出处见 [§5 表 2、§5.1，PDF 第 14–15 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=14) 和 [§6，PDF 第 15 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=15)。中文对照见[译文 3.0](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md) 的对应章节。
+出处见 [§5 表 2、§5.1，PDF 第 14–15 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=14) 和 [§6，PDF 第 15 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=15)。中文对照见[译文 3.0](sources/2611.05306v1/你不需要长上下文-3.0.md) 的对应章节。

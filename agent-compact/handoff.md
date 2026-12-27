@@ -16,7 +16,7 @@
 
 读 3a 和 3b 时，可以用两个问题筛选材料。对照**计划**，这条事实能帮接手者决定下一步做什么吗？对照**完成要求**，它能帮接手者判断任务是否已经完成吗？同一条事实可能同时回答两个问题。附录 A 没有要求把证据分成两栏。
 
-据 [附录 A，PDF 第 20 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=20)（[译文第 453–465 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L453-L465)）。
+据 [附录 A，PDF 第 20 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=20)（[译文第 453–465 行](sources/2611.05306v1/你不需要长上下文-3.0.md#附录-a怎样才算一次好的压缩)）。
 
 ## 两份压缩提示词如何安排这些内容？
 
@@ -35,7 +35,7 @@ G.1 开头问“要求得到什么”，G.2 开头问“目前得到什么”。
 
 **关键输出被截断。** 两份提示词都要求在摘要里写出一条范围明确、能取回缺失部分的命令，留待接手后执行。G.2 还明确禁止虚构观察结果。已经看到的数值可以连同来源写作证据，尚未看到的部分留待补查。
 
-据 [附录 G.1，PDF 第 30 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30)（[译文第 847–873 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L847-L873)）及 [G.2 压缩提示词，PDF 第 30–31 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=31)（[译文第 912–931 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L912-L931)）。完整措辞见[压缩提示词中英对照](compaction-prompts.md)。
+据 [附录 G.1，PDF 第 30 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30)（[译文第 847–873 行](sources/2611.05306v1/你不需要长上下文-3.0.md#g1mini-swe-agent)）及 [G.2 压缩提示词，PDF 第 30–31 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=31)（[译文第 912–931 行](sources/2611.05306v1/你不需要长上下文-3.0.md#g2mini-agent)）。完整措辞见[压缩提示词中英对照](compaction-prompts.md)。
 
 ## 原任务要保留，为什么 G.2 又要求别抄全文？
 
@@ -45,7 +45,7 @@ G.1 开头问“要求得到什么”，G.2 开头问“目前得到什么”。
 2. **模型写出状态。** 模型用助手消息交回摘要（recap）。它依据当前对话中的观察与进展，按压缩提示词选择后续所需的信息。
 3. **框架开启新对话。** 沿用系统提示词，重新提供原任务和压缩状态。G.2 的用户提示词开头有 `task`，文档清单属于 `input_details`，末尾才是含摘要的 `recap_section`。因此模型可以遵守 G.2 的要求，在摘要里省去任务全文和整份文档清单，同时保留附录 A 所说的原任务。
 
-据 [§2.4.1 图 3，PDF 第 7 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=7)（[译文第 156–168 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L156-L168)）和 [附录 G.2，PDF 第 30–31 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30)（[译文第 875–931 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L875-L931)）。
+据 [§2.4.1 图 3，PDF 第 7 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=7)（[译文第 156–168 行](sources/2611.05306v1/你不需要长上下文-3.0.md#241如何处理长对话上下文)）和 [附录 G.2，PDF 第 30–31 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30)（[译文第 875–931 行](sources/2611.05306v1/你不需要长上下文-3.0.md#g2mini-agent)）。
 
 ## 哪些是写摘要的指令，哪些会交给下一段对话？
 
@@ -70,4 +70,4 @@ G.1 开头问“要求得到什么”，G.2 开头问“目前得到什么”。
 
 附录 G 给出的是模板概要。表中的变量不等于模型要逐一填写的摘要栏位。除 G.1 要求目标写一行外，两份提示词都只要求摘要简明，未指定统一字数或 token 数，也未列出各任务的实际变量取值。
 
-据 [附录 G 模板，PDF 第 30 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30)和 [G.2 续页及变量表，PDF 第 31 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=31)（[译文第 843–946 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L843-L946)）。
+据 [附录 G 模板，PDF 第 30 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30)和 [G.2 续页及变量表，PDF 第 31 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=31)（[译文第 843–946 行](sources/2611.05306v1/你不需要长上下文-3.0.md#附录-g智能体框架概要)）。

@@ -16,15 +16,15 @@
 
 | 证据类型 | 论文内容与适用范围 | 知识库与原文 |
 | --- | --- | --- |
-| 实验方法 | FHA 保留全部动作与观察。EoCC 超过阈值后在当前对话生成限长摘要，框架沿用系统提示词，带着原任务和最新摘要开启新对话。SAC 每执行一次环境动作并看到结果后更新状态。 | [压缩机制](agent-compact/mechanism.md) · [§2.4.1 图 3，p.7](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=7) |
-| 作者的实验观察 | 保持准确率较好的交接包含逐字或近乎逐字的原任务、当前工作与意图、下一步，以及计划、完成条件和相关事实或产物指针。作者提醒，人的后续反馈可能使早期偏好重新变得重要。没有逐项消融或用户撤销保留率数据。 | [交接信息如何组织](agent-compact/handoff.md) · [附录 A，p.20](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=20) |
-| 实验提示词 | G.2 单独提供 `task`、`input_details` 和 `recap_section`，所以摘要可以省略任务全文和整份材料清单。G.1、G.2 要求压缩回合只写摘要，不调用工具。重要输出被截断时，留下精确的补读操作。 | [提示词中英对照](agent-compact/compaction-prompts.md) · [附录 G，p.30](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30) · [变量表，p.31](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=31) |
-| 思想实验与作者提议 | 固定容量的摘要无法保证答对任意一次历史抛硬币的结果。作者提议在上下文外保存每条消息，提供选择性读取工具。论文未报告该反例的回查实验。 | [压缩质量与历史依赖](agent-compact/quality.md) · [§3.1，p.10](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=10) |
+| 实验方法 | FHA 保留全部动作与观察。EoCC 超过阈值后在当前对话生成限长摘要，框架沿用系统提示词，带着原任务和最新摘要开启新对话。SAC 每执行一次环境动作并看到结果后更新状态。 | [压缩机制](agent-compact/mechanism.md) · [§2.4.1 图 3，p.7](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=7) |
+| 作者的实验观察 | 保持准确率较好的交接包含逐字或近乎逐字的原任务、当前工作与意图、下一步，以及计划、完成条件和相关事实或产物指针。作者提醒，人的后续反馈可能使早期偏好重新变得重要。没有逐项消融或用户撤销保留率数据。 | [交接信息如何组织](agent-compact/handoff.md) · [附录 A，p.20](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=20) |
+| 实验提示词 | G.2 单独提供 `task`、`input_details` 和 `recap_section`，所以摘要可以省略任务全文和整份材料清单。G.1、G.2 要求压缩回合只写摘要，不调用工具。重要输出被截断时，留下精确的补读操作。 | [提示词中英对照](agent-compact/compaction-prompts.md) · [附录 G，p.30](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=30) · [变量表，p.31](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=31) |
+| 思想实验与作者提议 | 固定容量的摘要无法保证答对任意一次历史抛硬币的结果。作者提议在上下文外保存每条消息，提供选择性读取工具。论文未报告该反例的回查实验。 | [压缩质量与历史依赖](agent-compact/quality.md) · [§3.1，p.10](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=10) |
 
 ### 两项与研究助手有关的实验结果
 
-- **多篇文章取证仍可能失分。** 六项长程基准中，Claude Opus 4.5 和 GPT 5.6 Sol 各测 22 组配置，较 FHA 下降超过 2 个百分点的各至多 5 组。但在 FRAMES 上，EoCC 采用 24K 总上限和 18K 触发阈值时，前者从 81.0% 降至 77.3%，后者从 90.2% 降至 86.9%。表中没有逐题说明损失原因。见[长程任务实验](agent-compact/evidence.md)、[§3，p.10](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=10)及[附录 C 表 6，p.23](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=23)。
-- **能检索长文本，仍需另测压缩后找图。** NIAH 实验中两款模型选择性读取文本都达到 100% 准确率，但压缩次数均为零。见[长输入与选择性读取](agent-compact/selective-reading.md)、[§2.4.2，p.7](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=7)及[附录 F 表 14，p.28](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=28)。
+- **多篇文章取证仍可能失分。** 六项长程基准中，Claude Opus 4.5 和 GPT 5.6 Sol 各测 22 组配置，较 FHA 下降超过 2 个百分点的各至多 5 组。但在 FRAMES 上，EoCC 采用 24K 总上限和 18K 触发阈值时，前者从 81.0% 降至 77.3%，后者从 90.2% 降至 86.9%。表中没有逐题说明损失原因。见[长程任务实验](agent-compact/evidence.md)、[§3，p.10](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=10)及[附录 C 表 6，p.23](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=23)。
+- **能检索长文本，仍需另测压缩后找图。** NIAH 实验中两款模型选择性读取文本都达到 100% 准确率，但压缩次数均为零。见[长输入与选择性读取](agent-compact/selective-reading.md)、[§2.4.2，p.7](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=7)及[附录 F 表 14，p.28](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf#page=28)。
 
 ## 2. 下一轮必须看到什么
 
@@ -144,4 +144,4 @@ completion: "线索与出处已核实，报告已保存在本地，未尝试发�
 
 ---
 
-**资料位置**　本文按 `agent-wiki/` 根目录解析相对链接。[专题索引](agent-compact/index.md)位于本仓库。[英文论文 PDF](../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf) 位于与仓库并列的 `agent-compact/` 目录。单独转交本文时，可按论文编号、章节、表号和 PDF 页码核对原文。
+**资料位置**　本文按 `agent-wiki/` 根目录解析相对链接。[专题索引](agent-compact/index.md)位于本仓库。[英文论文 PDF](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf) 收录在本仓库的 `agent-compact/sources/2611.05306v1/` 目录。单独转交本文时，可按论文编号、章节、表号和 PDF 页码核对原文。

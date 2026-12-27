@@ -13,7 +13,7 @@ NVIDIA《You don’t need long context》
 - [长程任务的实验结果与成本](agent-compact/evidence.md) — 比较不同模型的准确率、上下文用量和估算成本。
 - [维护日志](agent-compact/log.md) — 按日期查看本专题的更新。
 
-原文、译稿和插图链接依赖与 `agent-wiki` 并列的 `agent-compact` 目录。
+[英文原文 PDF](agent-compact/sources/2611.05306v1/原文/2611.05306v1.pdf) · [中文译文 3.0](agent-compact/sources/2611.05306v1/你不需要长上下文-3.0.md)（含插图）
 
 ## Agent 权限控制
 

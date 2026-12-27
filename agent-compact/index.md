@@ -1,10 +1,10 @@
 # Agent 如何用短上下文完成长任务？
 
-**交接时，框架保留原始任务，模型写清当前进展、意图、下一步计划、关键证据或其位置，以及任务的完成条件。** 新对话拿到原任务和这份摘要就能继续工作。遇到必须核对历史细节的任务，作者另提了一种补救办法，把完整记录保存在对话外，供 Agent 按需查阅。见 [§2.4.1，PDF 第 7 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=7)、[附录 A，第 20 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=20) 和 [§3.1，第 10 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=10)。
+**交接时，框架保留原始任务，模型写清当前进展、意图、下一步计划、关键证据或其位置，以及任务的完成条件。** 新对话拿到原任务和这份摘要就能继续工作。遇到必须核对历史细节的任务，作者另提了一种补救办法，把完整记录保存在对话外，供 Agent 按需查阅。见 [§2.4.1，PDF 第 7 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=7)、[附录 A，第 20 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=20) 和 [§3.1，第 10 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=10)。
 
 **交接摘要具体怎么写？** [交接信息如何组织](handoff.md)从附录 A 的选材原则出发，对照附录 G 两套框架怎样记录进度、证据和剩余计划。[压缩提示词中英对照](compaction-prompts.md)列出两份压缩提示词，以及 `mini-agent` 接续任务时使用的系统提示词和用户提示词（PDF 第 20、30–31 页）。
 
-在 NVIDIA《You don’t need long context》测试的六项长程基准上，两款权重不公开的前沿模型 Claude Opus 4.5 和 GPT 5.6 Sol 按阈值压缩后，准确率通常能接近或达到保留完整历史时的水平。开放权重模型中有明显例外。上下文总上限为 16K、压缩阈值为 12K 时，Qwen 3 Coder Next 在 SWE-bench Verified 上的解决率从 53.0% 降至 3.6%。见 [§3，PDF 第 9–10 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=9) 和 [附录 D 表 9，第 24 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=24)。
+在 NVIDIA《You don’t need long context》测试的六项长程基准上，两款权重不公开的前沿模型 Claude Opus 4.5 和 GPT 5.6 Sol 按阈值压缩后，准确率通常能接近或达到保留完整历史时的水平。开放权重模型中有明显例外。上下文总上限为 16K、压缩阈值为 12K 时，Qwen 3 Coder Next 在 SWE-bench Verified 上的解决率从 53.0% 降至 3.6%。见 [§3，PDF 第 9–10 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=9) 和 [附录 D 表 9，第 24 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=24)。
 
 *A handoff carries the original task, the agent’s intent and next steps, key evidence, and completion criteria. Threshold-based compaction broadly preserved accuracy for the two closed-weight frontier models tested, but some open-weight models suffered large losses.*
 
@@ -34,6 +34,8 @@
 
 ## 中英对读
 
-对照 [英文原文 PDF](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf) 与 [中文译文 3.0](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md)。长输入的文件读取方式见 §2.4.2（第 7 页，译文第 172–174 行），实验结论与适用范围见 §6（第 15 页，译文第 287–293 行）。有歧义时以英文原文为准。
+本 Wiki 收录了[英文原文 PDF](sources/2611.05306v1/原文/2611.05306v1.pdf)、[中文译文 3.0](sources/2611.05306v1/你不需要长上下文-3.0.md)和八张插图的离线副本，均来自本项目的原始材料。译文副本保留原稿行号，未核实能否访问的参考网址仅以文字保留。标有行号的译文链接跳到对应章节。
+
+长输入的文件读取方式见 §2.4.2（第 7 页，译文第 172–174 行），实验结论与适用范围见 §6（第 15 页，译文第 287–293 行）。有歧义时以英文原文为准。
 
 [维护日志](log.md)

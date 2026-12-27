@@ -18,3 +18,5 @@
 ## 2026-12-27
 
 [首页](index.md#工程实践)补充[工具结果清理](../engineering-practice/context-layers.md)和[压缩时机](../engineering-practice/compaction-timing.md)两个工程案例入口，区分博客费用估算与论文实验。
+
+将英文 PDF、中文译文 3.0 和八张插图复制到 Wiki 内，更新[首页](index.md)和六个专题页的引用。[交接信息如何组织](handoff.md)与[压缩提示词中英对照](compaction-prompts.md)中的译文链接改为跳转到对应章节，保留原稿行号，方便逐段核对。译文副本将未核实能否访问的参考网址保留为文字，原稿未改。

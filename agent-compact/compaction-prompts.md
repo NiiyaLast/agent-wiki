@@ -2,11 +2,11 @@
 
 [首页](index.md) · [长对话如何压缩与接续](mechanism.md) · [交接信息如何组织](handoff.md) · [压缩质量与历史依赖](quality.md)
 
-两份压缩提示词都要求 Agent 暂停手头的工作，只写一份简明的交接摘要（handoff recap）。[附录 G](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30)（[译文第 843–845 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L843-L845)）给出的是带占位符的模板。下文保留框内全文，花括号中的变量留待具体任务填入。
+两份压缩提示词都要求 Agent 暂停手头的工作，只写一份简明的交接摘要（handoff recap）。[附录 G](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30)（[译文第 843–845 行](sources/2611.05306v1/你不需要长上下文-3.0.md#附录-g智能体框架概要)）给出的是带占位符的模板。下文保留框内全文，花括号中的变量留待具体任务填入。
 
 ## G.1　mini-swe-agent 压缩提示词（Compaction prompt）
 
-[PDF 第 30 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30) · [译文第 847–873 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L847-L873)
+[PDF 第 30 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30) · [译文第 847–873 行](sources/2611.05306v1/你不需要长上下文-3.0.md#g1mini-swe-agent)
 
 G.1 明确说明，一旦达到压缩阈值，框架就把这段提示词作为一条用户消息发给模型。
 
@@ -57,7 +57,7 @@ If needed output was truncated, give a narrow command to retrieve it.
 
 ## G.2　mini-agent 压缩提示词（Compaction prompt）
 
-[PDF 第 30 页末](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30) 至 [第 31 页顶部](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=31) · [译文第 912–931 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L912-L931)
+[PDF 第 30 页末](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30) 至 [第 31 页顶部](sources/2611.05306v1/原文/2611.05306v1.pdf#page=31) · [译文第 912–931 行](sources/2611.05306v1/你不需要长上下文-3.0.md#g2mini-agent)
 
 **英文原文**
 
@@ -108,7 +108,7 @@ part. Do not invent observations or repeat the full task or document manifest.
 
 ### 系统提示词（System prompt）
 
-[PDF 第 30 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30) · [译文第 875–889 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L875-L889)
+[PDF 第 30 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30) · [译文第 875–889 行](sources/2611.05306v1/你不需要长上下文-3.0.md#g2mini-agent)
 
 **英文原文**
 
@@ -136,7 +136,7 @@ that it meets the task’s requirements. Keep command output focused.
 
 ### 用户提示词（User prompt）
 
-[PDF 第 30 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30) · [译文第 891–910 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L891-L910)
+[PDF 第 30 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30) · [译文第 891–910 行](sources/2611.05306v1/你不需要长上下文-3.0.md#g2mini-agent)
 
 **英文原文**
 
@@ -184,6 +184,6 @@ Submission:
 
 **什么时候可以运行命令？** G.2 的系统提示词要求通过 bash 工作，`{command_rules}` 规定执行回合的调用要求。到了压缩回合，G.1 明令禁止运行命令或调用工具，G.2 明令禁止调用工具。如果重要输出遭截断，写下能取回缺失部分的命令，留给下一段执行。G.2 还要求交接摘要不得虚构观察结果，也不要复述完整任务或整份文档清单。
 
-**哪些内容仍待填入？** [第 31 页变量表](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=31)（[译文第 933–946 行](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md#L933-L946)）解释了各变量的用途，未给出每项任务实际填入的文本，例如哪些文件能跨对话保留、要补充哪些证据、用哪条命令提交。字段对照和变量说明见[交接信息如何组织](handoff.md)。
+**哪些内容仍待填入？** [第 31 页变量表](sources/2611.05306v1/原文/2611.05306v1.pdf#page=31)（[译文第 933–946 行](sources/2611.05306v1/你不需要长上下文-3.0.md#g2mini-agent)）解释了各变量的用途，未给出每项任务实际填入的文本，例如哪些文件能跨对话保留、要补充哪些证据、用哪条命令提交。字段对照和变量说明见[交接信息如何组织](handoff.md)。
 
 **排版说明。** 英文保留 PDF 框内的分行、缩进和标点，G.2 压缩提示词在 `{persistence}` 后接续第 31 页，略去页眉、页码和框线。中文照录本地译稿，保留译稿的分行和标点，未按英文重新断行。

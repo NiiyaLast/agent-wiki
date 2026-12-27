@@ -18,7 +18,7 @@
 
 *Across compaction frequencies, the most accuracy-preserving handoffs shared this structure.* 作者把同一结构用到了本文考察的每类工作流。仅凭这项观察，无法判断改变压缩频率会怎样影响准确率。附录 A 也没有报告逐项删去这些内容后的准确率变化。不同压缩方式下的任务表现见[实验证据](evidence.md)。
 
-出处见 [附录 A，PDF 第 20 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=20) 和 [§3，PDF 第 10 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=10)。[中文译文](../../agent-compact/you-dont-need-long-context/你不需要长上下文-3.0.md)对应附录 A「怎样才算一次好的压缩？」第 2 段至末尾及第 3 节末段。
+出处见 [附录 A，PDF 第 20 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=20) 和 [§3，PDF 第 10 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=10)。[中文译文](sources/2611.05306v1/你不需要长上下文-3.0.md)对应附录 A「怎样才算一次好的压缩？」第 2 段至末尾及第 3 节末段。
 
 ## 原任务要保留，摘要里还要抄一遍吗？
 
@@ -26,7 +26,7 @@
 
 筛选证据时，先看 `persistence` 说明哪些文件和环境状态能跨对话保留。**如果关键输出被截断**，两份压缩提示词都要求写出一条范围明确、能取回缺失部分的命令，留给下一段执行。G.2 还明确禁止编造观察结果。两套框架如何区分事实与假设、记录验证结果和安排下一步，见[交接信息如何组织](handoff.md)。具体措辞见[压缩提示词中英对照](compaction-prompts.md)。
 
-出处见 [§2.4.1 图 3，PDF 第 7 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=7)、[附录 G.1–G.2，PDF 第 30 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=30) 及 [G.2 续页与变量表，PDF 第 31 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=31)。译文对应图 3、附录 G 两段「压缩提示词」及末尾变量表。
+出处见 [§2.4.1 图 3，PDF 第 7 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=7)、[附录 G.1–G.2，PDF 第 30 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=30) 及 [G.2 续页与变量表，PDF 第 31 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=31)。译文对应图 3、附录 G 两段「压缩提示词」及末尾变量表。
 
 ## 哪些历史不能靠摘要恢复？
 
@@ -38,4 +38,4 @@
 
 **人参与指导时，哪些信息还可能用得上？** 附录 A 将这类软件工程工作流分为两个环节，Agent 自主执行任务，以及接收并理解人的指导性反馈（steering feedback）。反馈可能引出原计划之外的工作，先前指令里的用户偏好也可能重新变得关键。交接时还要考虑这些潜在需求。自主任务的准确率无法说明交接后保住了多少用户偏好。
 
-出处见 [§3.1，PDF 第 10 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=10) 和 [附录 A 首段，PDF 第 20 页](../../agent-compact/you-dont-need-long-context/原文/2611.05306v1.pdf#page=20)。译文对应第 3.1 节「长程任务有时可能需要历史记录」和附录 A 首段。
+出处见 [§3.1，PDF 第 10 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=10) 和 [附录 A 首段，PDF 第 20 页](sources/2611.05306v1/原文/2611.05306v1.pdf#page=20)。译文对应第 3.1 节「长程任务有时可能需要历史记录」和附录 A 首段。
